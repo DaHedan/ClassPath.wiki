@@ -1,4 +1,4 @@
-# <img width="32" height="32" alt="ClassPath_256" src="https://github.com/user-attachments/assets/d9f56747-8dbe-47c2-8bfa-d63100a6e746" /> ClassPath v1.0 Wiki ![release](https://img.shields.io/badge/release-v1.0-blue?logo=release) ![License](https://img.shields.io/github/license/DaHedan/ClassPath) ![language](https://img.shields.io/badge/language-Dart-00B4AB?logo=release)
+# <img width="32" height="32" alt="ClassPath_256" src="https://github.com/user-attachments/assets/d9f56747-8dbe-47c2-8bfa-d63100a6e746" /> ClassPath v1.0 Wiki ![release](https://img.shields.io/badge/release-v1.0.0-blue?logo=release) ![License](https://img.shields.io/github/license/DaHedan/ClassPath) ![language](https://img.shields.io/badge/language-Dart-00B4AB?logo=release)
 
 欢迎使用 ClassPath Wiki，这里有关于 ClassPath 的详细信息。
 
