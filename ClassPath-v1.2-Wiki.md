@@ -1,4 +1,4 @@
-# <img width="32" height="32" alt="ClassPath_256" src="https://github.com/user-attachments/assets/d9f56747-8dbe-47c2-8bfa-d63100a6e746" /> ClassPath v1.2 Wiki ![release](https://img.shields.io/badge/release-v1.2.0-blue?logo=release) ![License](https://img.shields.io/github/license/DaHedan/ClassPath) ![language](https://img.shields.io/badge/language-Dart-00B4AB?logo=release)
+# <img width="32" height="32" alt="ClassPath_256" src="https://github.com/user-attachments/assets/d9f56747-8dbe-47c2-8bfa-d63100a6e746" /> ClassPath v1.2 Wiki ![release](https://img.shields.io/badge/release-v1.2.1-blue?logo=release) ![License](https://img.shields.io/github/license/DaHedan/ClassPath) ![language](https://img.shields.io/badge/language-Dart-00B4AB?logo=release)
 
 欢迎使用 ClassPath Wiki，这里有关于 ClassPath 的详细信息。
 
@@ -46,14 +46,14 @@ ClassPath 是一款跨平台课程表应用，提供单日、单周、本学期�
 ### 安装步骤（安装包版）
 
 #### Windows
-1. 下载 Windows 安装包：[ClassPath_1.2_x64_Setup.exe.zip](https://github.com/DaHedan/ClassPath/releases/download/v1.2.0/ClassPath_1.2_x64_Setup.exe.zip)
+1. 下载 Windows 安装包：[ClassPath_1.2_x64_Setup.exe.zip](https://github.com/DaHedan/ClassPath/releases/download/v1.2.1/ClassPath_1.2_x64_Setup.exe.zip)
 2. 解压压缩包
 3. 双击运行安装程序
 4. 按提示完成安装（默认路径：`C:\Program Files\ClassPath`）
 5. 启动应用
 
 #### Android
-1. 下载 Android 安装包：[ClassPath_1.2_app.apk](https://github.com/DaHedan/ClassPath/releases/download/v1.2.0/ClassPath_1.2_app.apk)
+1. 下载 Android 安装包：[ClassPath_1.2_app.apk](https://github.com/DaHedan/ClassPath/releases/download/v1.2.1/ClassPath_1.2_app.apk)
 2. 打开安装包文件
 3. 允许安装未知来源应用
 4. 安装 APK
@@ -62,7 +62,7 @@ ClassPath 是一款跨平台课程表应用，提供单日、单周、本学期�
 ### 便携版使用（压缩包版）
 
 #### Windows（压缩包版）
-1. 下载 Windows 便携版压缩包：[ClassPath_1.2_x64.zip](https://github.com/DaHedan/ClassPath/releases/download/v1.2.0/ClassPath_1.2_x64.zip)
+1. 下载 Windows 便携版压缩包：[ClassPath_1.2_x64.zip](https://github.com/DaHedan/ClassPath/releases/download/v1.2.1/ClassPath_1.2_x64.zip)
 2. 解压到任意目录
 3. 双击运行 `ClassPath.exe`
 
